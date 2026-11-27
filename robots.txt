@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dasdasdas2124.onrender.com/sitemap.xml
